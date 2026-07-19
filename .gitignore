@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+artifacts/
+*.user
+*.env
+secrets.*
+credentials.*
+GoogleService-Info.plist
+google-services.json
