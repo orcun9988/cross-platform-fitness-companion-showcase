@@ -4,15 +4,15 @@ A .NET MAUI portfolio snapshot for a local-first fitness companion spanning nutr
 
 > **Portfolio snapshot:** the complete application, proprietary reference datasets, external service integrations, personal-health workflows and production configuration remain private. This repository intentionally contains only a representative model and view-model excerpt.
 
-## Sanitized UI preview
+## Real application capture
 
-![Fitness dashboard preview](docs/images/dashboard.png)
+![PulseTrack running Windows dashboard](docs/images/dashboard-runtime.png)
 
-The preview contains fictional health values and neutral branding.
+This image was captured directly from a running Windows build of the private .NET MAUI application. It is not a design mockup. The portfolio capture mode injects fictional fitness values and does not read or publish personal health records.
 
 ## Product scope demonstrated by the private application
 
-- Cross-platform .NET MAUI application for Android, iOS, Windows and macOS
+- Cross-platform .NET MAUI application targeting Android, iOS, Windows and macOS
 - C# + XAML with MVVM separation and dependency injection
 - Nutrition/macronutrient logging and a large local food reference dataset
 - Workout plans, exercise history, personal records and rest timers
@@ -53,4 +53,4 @@ Data stores, health-service adapters, remote endpoints and recommendation logic 
 
 ## Status
 
-Public portfolio showcase only. Not a medical device and not intended for diagnosis or treatment.
+The complete application is maintained privately; this repository is a deliberately limited public engineering showcase. Not a medical device and not intended for diagnosis or treatment.
